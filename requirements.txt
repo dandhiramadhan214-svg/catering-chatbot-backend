@@ -1,0 +1,5 @@
+flask
+tensorflow==2.19.0
+numpy==1.24.3
+nltk==3.9.2
+gunicorn
